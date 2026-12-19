@@ -1,1 +1,1 @@
-app-v1.0.7 · 2026-10-26 · Buscar: ficha del producto y avisos de internet
+app-v1.0.8 · 2026-12-19 00:25 UTC · commit 00dad71
